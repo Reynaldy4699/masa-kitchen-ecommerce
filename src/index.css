@@ -18,6 +18,11 @@
     overflow-x: hidden;
     margin: 0;
   }
+
+  input,
+  textarea {
+    user-select: text;
+  }
 }
 
 /* Continuous ambient marquee */

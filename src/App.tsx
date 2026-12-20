@@ -8,6 +8,7 @@ import { DishModal } from './components/DishModal'
 import { ExperienceSection } from './components/ExperienceSection'
 import { FooterSection } from './components/FooterSection'
 import { HeroSection } from './components/HeroSection'
+import { InspectionGuard } from './components/InspectionGuard'
 import { MarqueeStrip } from './components/MarqueeStrip'
 import { MenuSection } from './components/MenuSection'
 import { Navbar } from './components/Navbar'
@@ -65,7 +66,8 @@ function PageShell() {
   }, [setActiveSection, activePortal])
 
   return (
-    <div className="relative min-h-screen">
+    <div className="relative min-h-screen select-none">
+      <InspectionGuard />
       {activePortal === 'admin' && user?.role === 'admin' ? (
         <AdminDashboard />
       ) : activePortal === 'user' && user ? (
