@@ -1,5 +1,7 @@
 # MASA. — Minimalist Artisanal Food E-Commerce
 
+**Live Demo:** https://reynaldy4699.github.io/masa-kitchen-ecommerce/
+
 A portfolio-grade, minimalist culinary e-commerce web application built with **React 19**, **TypeScript**, **Tailwind CSS v4**, and **Framer Motion** — featuring continuous living motion, section-by-section morphing backgrounds, interactive shopping bag & checkout, dedicated **User Member Portal** & **Admin Kitchen Console**, and a dual-mode architecture that works **100% standalone on GitHub Pages** while also connecting seamlessly to a **local Node.js REST API**.
 
 ## Demo Accounts & Promo Code
